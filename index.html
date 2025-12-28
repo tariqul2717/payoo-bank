@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo</title>
+
+    <!-- daisyUI setup -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Outfit font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-[#F4F5F7] max-w-md min-h-screen py-6 mx-auto">
+    <!-- Header  -->
+    <header>
+        <nav class="flex justify-center items-center mt-20">
+            <div class="mt-10 relative flex justify-center items-center w-9/12 mb-10">
+                <img class="w-48 absolute" src="assets/bg.png" alt="">
+                <img class="w-16" src="assets/Group.png" alt="">
+            </div>
+        </nav>
+    </header>
+
+    <!-- Login -->
+     <div class="hero">
+            <div class="hero-content flex-col lg:flex-row-reverse">
+                <div class="card bg-white h-[317px] w-[402px] max-w-sm rounded-3xl shadow-2xl">
+                    <div class="card-body">
+                        <fieldset class="fieldset">
+                            <div class="mb-4">
+                                <label class="label font-bold text-[#080808] mb-3">Mobile Number</label>
+                                <input type="number" value="01790063768" id="mb-nmbr" class="input bg-[#F4F6F7] rounded-3xl px-4 py-5 h-[52px] w-[338px] " placeholder="Enter your number"/>
+                            </div>
+                            <div class="mb-4">
+                                <label class="label font-bold text-[#080808] mb-3">4 Digit Pin</label>
+                                <input type="password" value="1234" id="pin-nmbr" class="input bg-[#F4F6F7] rounded-3xl px-5 py-4 h-[52px] w-[338px] " placeholder="Enter 4 Digit Pin"/>
+                            </div>
+                            
+                            <button id="login-btn" class="btn bg-[#0874F2] rounded-3xl h-[53px] w-[338px] text-white gap-2.5 px-5 py-3.5 font-semibold text-[20px] mb-4">Login</button>
+                        </fieldset>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+    <script src="JS/code.js"></script>
+</body>
+</html>
